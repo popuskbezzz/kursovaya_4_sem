@@ -1,0 +1,14 @@
+.amount {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.income { color: var(--color-income); }
+.expense { color: var(--color-expense); }
+.neutral { color: var(--color-text-primary); }
+
+.sm { font-size: var(--font-size-sm); }
+.md { font-size: var(--font-size-base); }
+.lg { font-size: var(--font-size-xl); }
+.xl { font-size: var(--font-size-2xl); }

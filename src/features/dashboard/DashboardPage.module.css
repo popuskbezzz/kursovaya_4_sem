@@ -1,0 +1,241 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.balanceCard {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #2d5a8e 100%);
+  border-color: transparent;
+  color: white;
+}
+
+.balanceTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-sm);
+}
+
+.balanceLabel {
+  font-size: var(--font-size-sm);
+  opacity: 0.8;
+}
+
+.modeBadge {
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.15);
+  color: rgba(255, 255, 255, 0.9);
+  white-space: nowrap;
+}
+
+.balanceSub {
+  min-height: 20px;
+  margin-top: 4px;
+}
+
+.balanceNegNote {
+  font-size: var(--font-size-sm);
+  opacity: 0.8;
+}
+
+.totals {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.totalItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  flex: 1;
+}
+
+.totalIcon {
+  font-size: 20px;
+  opacity: 0.8;
+}
+
+.totalLabel {
+  font-size: var(--font-size-xs);
+  opacity: 0.7;
+  margin-bottom: 2px;
+}
+
+/* Override AmountDisplay colors for gradient card — span[class*="amount"] works with CSS modules
+   because hashed names still contain the substring "amount" */
+.balanceCard :global([class*="amount"]) {
+  color: white !important;
+}
+
+.totalDivider {
+  width: 1px;
+  height: 40px;
+  background: rgba(255,255,255,0.2);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-md);
+}
+
+@media (max-width: 480px) {
+  .grid { grid-template-columns: 1fr; }
+}
+
+.metaLabel {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.metaHint {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-tertiary);
+  margin-top: 4px;
+}
+
+.quickAction {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sectionTitle {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-md);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-lg) var(--spacing-lg) 0;
+}
+
+.seeAll {
+  font-size: var(--font-size-sm);
+  color: var(--color-primary);
+}
+
+.hints {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.hint {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+}
+
+.hint-warning { background: var(--color-warning-bg); color: var(--color-warning); }
+.hint-success { background: var(--color-success-bg); color: var(--color-success); }
+.hint-info { background: var(--color-info-bg); color: var(--color-info); }
+
+.limits {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.limitRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  font-size: var(--font-size-sm);
+}
+
+.limitBar {
+  flex: 1;
+  height: 6px;
+  background: var(--color-bg);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.limitFill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.3s ease;
+}
+
+.limitWarning { background: var(--color-warning); }
+.limitExceeded { background: var(--color-expense); }
+
+.limitPct {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-tertiary);
+  min-width: 32px;
+  text-align: right;
+}
+
+.txList {
+  list-style: none;
+  padding: var(--spacing-md) 0;
+}
+
+.txItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.txItem:last-child {
+  border-bottom: none;
+}
+
+.txIcon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.txInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.txCat {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-text-primary);
+  display: block;
+}
+
+.txComment {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-tertiary);
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.txRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.txDate {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-tertiary);
+}

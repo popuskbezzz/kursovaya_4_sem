@@ -1,0 +1,21 @@
+.doughnutWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 260px;
+  margin: 0 auto;
+  padding: 12px 0;
+}
+
+.doughnutWrapper canvas {
+  display: block;
+}
+
+.lineWrapper {
+  position: relative;
+  width: 100%;
+  height: 260px;
+}
+
+.lineWrapper canvas {
+  display: block;
+}

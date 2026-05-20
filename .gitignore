@@ -7,3 +7,6 @@ dist-ssr
 coverage
 .DS_Store
 publish/
+*.pdf
+*.docx
+*.doc

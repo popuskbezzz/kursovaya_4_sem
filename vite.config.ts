@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import { resolve } from 'path';
 
 export default defineConfig({
-  base: '/kazna/',
+  base: '/kursovaya_4_sem/',
   plugins: [react()],
   resolve: {
     alias: {

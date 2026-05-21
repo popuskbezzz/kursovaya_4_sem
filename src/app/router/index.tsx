@@ -1,4 +1,4 @@
-import { createBrowserRouter, Navigate } from 'react-router-dom';
+import { createHashRouter, Navigate } from 'react-router-dom';
 import { AppLayout } from '@/components/layout/AppLayout';
 import { ProtectedRoute } from '@/features/auth/ProtectedRoute';
 import { LoginPage } from '@/features/auth/LoginPage';
@@ -10,7 +10,7 @@ import { AnalyticsPage } from '@/features/analytics/AnalyticsPage';
 import { GoalsPage } from '@/features/goals/GoalsPage';
 import { SettingsPage } from '@/features/settings/SettingsPage';
 
-export const router = createBrowserRouter(
+export const router = createHashRouter(
   [
     {
       path: '/login',

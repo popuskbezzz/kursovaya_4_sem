@@ -10,3 +10,12 @@ publish/
 *.pdf
 *.docx
 *.doc
+scripts/
+docs/
+.agents/
+.claude/
+AUDIT_REPORT.md
+CLAUDE.md
+COURSE_NOTES.md
+teacher_corrections.txt
+Заключение.txt
